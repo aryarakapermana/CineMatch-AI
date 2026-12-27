@@ -1,12 +1,5 @@
 # 🎬 CineMatch AI — Sistem Rekomendasi Film Berbasis Content-Based Filtering
 
-[![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6+-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![React 19](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![Tailwind CSS v4](https://img.shields.io/badge/TailwindCSS-v4.0-38BDF8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-phpMyAdmin-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Tests Passing](https://img.shields.io/badge/Tests-9%2F9%20PASS-brightgreen)](https://github.com/aryarakapermana/CineMatch-AI)
 
 > **CineMatch AI** adalah proyek **Machine Learning pertama saya** — sebuah aplikasi web rekomendasi film berbasis *Content-Based Filtering* (TF-IDF + Cosine Similarity) yang dilatih menggunakan dataset **TMDB 5000 Movie Metadata** (4.803 film) dan disajikan melalui antarmuka web modern bertema *Dark Cinematic Aura* dengan dukungan dwibahasa (**English & Bahasa Indonesia**).
 
