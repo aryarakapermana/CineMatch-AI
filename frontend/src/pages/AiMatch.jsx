@@ -33,19 +33,49 @@ const QUICK_TRY_MOVIES = [
   { id: 19995, title: 'Avatar' },
 ];
 
+const LAST_MOVIE_STORAGE_KEY = 'cinematch_ai_last_movie_id';
+
+function readSavedMovieState() {
+  try {
+    const raw = sessionStorage.getItem(LAST_MOVIE_STORAGE_KEY);
+    if (raw === 'cleared') return 'cleared';
+    const parsed = Number(raw);
+    if (Number.isFinite(parsed) && parsed > 0) return parsed;
+  } catch {
+    // Ignore storage errors
+  }
+  return null;
+}
+
+function writeSavedMovieState(value) {
+  try {
+    if (value === null) {
+      sessionStorage.removeItem(LAST_MOVIE_STORAGE_KEY);
+    } else {
+      sessionStorage.setItem(LAST_MOVIE_STORAGE_KEY, String(value));
+    }
+  } catch {
+    // Ignore storage errors
+  }
+}
+
 export default function AiMatch() {
   const { lang, t } = useLanguage();
   const { token } = useAuthWatchlist();
   const [searchParams, setSearchParams] = useSearchParams();
+  const [savedState, setSavedState] = useState(() => readSavedMovieState());
 
   const rawMovieId = Number(searchParams.get('movieId'));
+  const hasUrlMovieId = Number.isFinite(rawMovieId) && rawMovieId > 0;
   const paramQuery = (searchParams.get('q') || '').trim();
-  const activeMovieId =
-    Number.isFinite(rawMovieId) && rawMovieId > 0
-      ? rawMovieId
-      : paramQuery
+
+  const activeMovieId = hasUrlMovieId
+    ? rawMovieId
+    : paramQuery
+      ? null
+      : savedState === 'cleared'
         ? null
-        : 157336;
+        : savedState || 157336;
 
   const [selectedMovie, setSelectedMovie] = useState(null);
   const [inputText, setInputText] = useState(paramQuery);
@@ -58,6 +88,14 @@ export default function AiMatch() {
     dropdownOpen ? inputText : '',
     { limit: 6, delayMs: 220 }
   );
+
+  // Persist whenever an explicit movieId is active via URL or selection
+  useEffect(() => {
+    if (hasUrlMovieId) {
+      writeSavedMovieState(rawMovieId);
+      setSavedState(rawMovieId);
+    }
+  }, [hasUrlMovieId, rawMovieId]);
 
   const loadForMovieId = useCallback(
     async (movieId, currentLang, signal) => {
@@ -115,15 +153,19 @@ export default function AiMatch() {
 
   function selectMovie(movie) {
     setDropdownOpen(false);
+    writeSavedMovieState(movie.id);
+    setSavedState(movie.id);
     setSearchParams({ movieId: String(movie.id) });
   }
 
   function clearSelected() {
+    writeSavedMovieState('cleared');
+    setSavedState('cleared');
     setSelectedMovie(null);
     setInputText('');
     setRecommendations([]);
     setDropdownOpen(true);
-    setSearchParams({});
+    setSearchParams({}, { replace: true });
   }
 
   function handleSubmit(e) {
