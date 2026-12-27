@@ -57,13 +57,29 @@ Model dilatih pada notebook [CineMatch_AI_Movie_Recommendation.ipynb](./machine-
 <a id="-tangkapan-lar-antarmuka-ui-showcase"></a>
 ## 🖼️ Tangkapan Layar Antarmuka (UI Showcase)
 
-| Halaman Beranda (`Home`) | Rekomendasi AI (`AI Match`) |
+Seluruh tangkapan layar diambil langsung dari aplikasi yang berjalan secara lokal menggunakan dataset **TMDB 5000** dan poster resmi TMDB (utama dalam **Bahasa Indonesia**, dilengkapi perbandingan **English**).
+
+### Halaman Utama & Section
+
+| Beranda Lengkap (`Home`) | Hero & Live Search Dropdown |
 | :---: | :---: |
-| ![Home](./docs/screenshots/01-home.png) | ![AI Match](./docs/screenshots/02-ai-match.png) |
-| **Jelajahi Katalog (`Discover`)** | **Tentang CineMatch AI (`About`)** |
-| ![Discover](./docs/screenshots/03-discover.png) | ![About](./docs/screenshots/04-about.png) |
-| **Masuk (`Login`)** | **Daftar Akun (`Sign Up`)** |
-| ![Login](./docs/screenshots/05-login.png) | ![Sign Up](./docs/screenshots/06-signup.png) |
+| ![Beranda Lengkap](./docs/screenshots/01-home-full.png) | ![Live Search Dropdown](./docs/screenshots/02-home-hero-search.png) |
+| **Film Pilihan & Sedang Populer** | **Jelajahi Katalog (`Discover`)** |
+| ![Film Pilihan & Sedang Populer](./docs/screenshots/03-home-featured-trending.png) | ![Jelajahi Katalog](./docs/screenshots/04-discover-full.png) |
+| **Filter Genre Katalog (`Aksi`)** | **Rekomendasi AI (`AI Match`)** |
+| ![Filter Genre Aksi](./docs/screenshots/05-discover-genre-filter.png) | ![Rekomendasi AI](./docs/screenshots/06-ai-match-full.png) |
+| **Pencarian di Rekomendasi AI** | **Detail Film (`Movie Detail`)** |
+| ![Pencarian AI Match](./docs/screenshots/07-ai-match-search-dropdown.png) | ![Detail Film](./docs/screenshots/08-movie-detail-full.png) |
+
+### Daftar Tonton, Autentikasi, Informasi & Fitur Dwibahasa
+
+| Daftar Tonton — Mode Tamu (`Guest`) | Daftar Tonton — Setelah Login |
+| :---: | :---: |
+| ![Watchlist Tamu](./docs/screenshots/09-watchlist-guest.png) | ![Watchlist Login](./docs/screenshots/10-watchlist-logged-in.png) |
+| **Tentang CineMatch AI (`About`)** | **Masuk (`Login`)** |
+| ![Tentang CineMatch AI](./docs/screenshots/11-about-full.png) | ![Masuk](./docs/screenshots/12-login.png) |
+| **Daftar Akun (`Sign Up`)** | **Mode Dwibahasa (`EN`)** |
+| ![Daftar Akun](./docs/screenshots/13-signup.png) | ![Mode Dwibahasa EN](./docs/screenshots/14-bilingual-en.png) |
 
 ---
 
