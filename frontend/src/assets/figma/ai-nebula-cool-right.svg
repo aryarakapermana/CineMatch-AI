@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="574" height="508" viewBox="0 0 574 508" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Nebula &#194;&#183; cool right" filter="url(#filter0_f_0_150)">
+<ellipse cx="287" cy="254" rx="178" ry="145" fill="#424FE6" fill-opacity="0.22"/>
+</g>
+<defs>
+<filter id="filter0_f_0_150" x="0" y="0" width="574" height="508" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="54.5" result="effect1_foregroundBlur_0_150"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="310" height="200" viewBox="0 0 310 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="About &#194;&#183; starlight centerpiece">
+<g id="Aurora &#194;&#183; indigo" filter="url(#filter0_f_0_5)">
+<ellipse cx="156" cy="100" rx="39" ry="31" fill="#4563F2" fill-opacity="0.7"/>
+</g>
+<mask id="stroke0_0_5" fill="white">
+<path d="M218 101C218 114.807 189.794 126 155 126C120.206 126 92 114.807 92 101C92 87.1929 120.206 76 155 76C189.794 76 218 87.1929 218 101Z"/>
+</mask>
+<ellipse id="Fine orbit" cx="155" cy="101" rx="63" ry="25" stroke-width="2" stroke="#C7A6FF" stroke-opacity="0.28" mask="url(#stroke0_0_5)"/>
+<mask id="stroke1_0_5" fill="white">
+<path d="M245 101C245 124.748 204.706 144 155 144C105.294 144 65 124.748 65 101C65 77.2518 105.294 58 155 58C204.706 58 245 77.2518 245 101Z"/>
+</mask>
+<ellipse id="Fine orbit_2" cx="155" cy="101" rx="90" ry="43" stroke-width="2" stroke="#C7A6FF" stroke-opacity="0.2" mask="url(#stroke1_0_5)"/>
+<circle id="Star particle" cx="29" cy="126" r="1" fill="#C7A6FF" fill-opacity="0.42"/>
+<circle id="Star particle_2" cx="60.5" cy="50.5" r="1.5" fill="#C7A6FF" fill-opacity="0.57"/>
+<circle id="Star particle_3" cx="87.5" cy="151.5" r="1.5" fill="#C7A6FF" fill-opacity="0.72"/>
+<circle id="Star particle_4" cx="120" cy="72" r="1" fill="#C7A6FF" fill-opacity="0.61"/>
+<circle id="Star particle_5" cx="153.5" cy="99.5" r="2.5" fill="#C7A6FF" fill-opacity="0.95"/>
+<circle id="Star particle_6" cx="198.5" cy="83.5" r="1.5" fill="#C7A6FF" fill-opacity="0.72"/>
+<circle id="Star particle_7" cx="226.5" cy="126.5" r="1.5" fill="#C7A6FF" fill-opacity="0.84"/>
+<circle id="Star particle_8" cx="254" cy="60" r="1" fill="#C7A6FF" fill-opacity="0.53"/>
+<circle id="Star particle_9" cx="283.5" cy="114.5" r="1.5" fill="#C7A6FF" fill-opacity="0.66"/>
+</g>
+<defs>
+<filter id="filter0_f_0_5" x="80" y="32" width="152" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="18.5" result="effect1_foregroundBlur_0_5"/>
+</filter>
+</defs>
+</svg>

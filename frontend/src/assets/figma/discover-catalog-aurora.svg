@@ -1,0 +1,48 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1280" height="424" viewBox="0 0 1280 424" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Catalog &#194;&#183; aurora ambience" clip-path="url(#clip0_0_4)">
+<g id="Aurora &#194;&#183; violet" filter="url(#filter0_f_0_4)">
+<ellipse cx="935.5" cy="65" rx="171.5" ry="38" fill="#733BE3" fill-opacity="0.32"/>
+</g>
+<mask id="stroke0_0_4" fill="white">
+<path d="M1199 58.5C1199 80.8675 1088.19 99 951.5 99C814.81 99 704 80.8675 704 58.5C704 36.1325 814.81 18 951.5 18C1088.19 18 1199 36.1325 1199 58.5Z"/>
+</mask>
+<ellipse id="Fine orbit" cx="951.5" cy="58.5" rx="247.5" ry="40.5" stroke-width="2" stroke="#C7A6FF" stroke-opacity="0.17" mask="url(#stroke0_0_4)"/>
+<mask id="stroke1_0_4" fill="white">
+<path d="M1160 59C1160 73.3594 1068.67 85 956 85C843.334 85 752 73.3594 752 59C752 44.6406 843.334 33 956 33C1068.67 33 1160 44.6406 1160 59Z"/>
+</mask>
+<ellipse id="Fine orbit_2" cx="956" cy="59" rx="204" ry="26" stroke-width="2" stroke="#C7A6FF" stroke-opacity="0.15" mask="url(#stroke1_0_4)"/>
+<circle id="Star particle" cx="740" cy="56" r="1" fill="#C7A6FF" fill-opacity="0.46"/>
+<circle id="Star particle_2" cx="822.5" cy="40.5" r="1.5" fill="#C7A6FF" fill-opacity="0.7"/>
+<circle id="Star particle_3" cx="939" cy="49" r="1" fill="#C7A6FF" fill-opacity="0.64"/>
+<circle id="Star particle_4" cx="1074.5" cy="56.5" r="1.5" fill="#C7A6FF" fill-opacity="0.52"/>
+<circle id="Star particle_5" cx="1137" cy="39" r="1" fill="#C7A6FF" fill-opacity="0.55"/>
+<g id="Aurora &#194;&#183; indigo" filter="url(#filter1_f_0_4)">
+<ellipse cx="642.5" cy="381.5" rx="432.5" ry="33.5" fill="#4563F2" fill-opacity="0.33"/>
+</g>
+<mask id="stroke2_0_4" fill="white">
+<path d="M1004 377.5C1004 396.002 841.255 411 640.5 411C439.744 411 277 396.002 277 377.5C277 358.998 439.744 344 640.5 344C841.255 344 1004 358.998 1004 377.5Z"/>
+</mask>
+<ellipse id="Fine orbit_3" cx="640.5" cy="377.5" rx="363.5" ry="33.5" stroke-width="2" stroke="#C7A6FF" stroke-opacity="0.17" mask="url(#stroke2_0_4)"/>
+<circle id="Star particle_6" cx="182" cy="400" r="1" fill="#C7A6FF" fill-opacity="0.47"/>
+<circle id="Star particle_7" cx="337.5" cy="394.5" r="1.5" fill="#C7A6FF" fill-opacity="0.63"/>
+<circle id="Star particle_8" cx="545" cy="389" r="1" fill="#C7A6FF" fill-opacity="0.57"/>
+<circle id="Star particle_9" cx="748.5" cy="396.5" r="1.5" fill="#C7A6FF" fill-opacity="0.58"/>
+<circle id="Star particle_10" cx="964.5" cy="391.5" r="1.5" fill="#C7A6FF" fill-opacity="0.55"/>
+<circle id="Star particle_11" cx="1082" cy="398" r="1" fill="#C7A6FF" fill-opacity="0.52"/>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="704" y="-33" width="463" height="196" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<filter id="filter1_f_0_4" x="146" y="284" width="993" height="195" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="32" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<clipPath id="clip0_0_4">
+<rect width="1280" height="424" fill="white"/>
+</clipPath>
+</defs>
+</svg>
